@@ -1,0 +1,3 @@
+Es importante porque herramientas como Git permiten llevar un control de todos los cambios que se hacen en un proyecto de software. Gracias a eso, los desarrolladores pueden guardar diferentes versiones del código y recuperar información si ocurre un error o si algo deja de funcionar después de una modificación
+
+Además Git facilita el trabajo en equipo, ya que varias personas pueden trabajar al mismo tiempo sin desordenar el proyecto. Cada cambio queda registrado, así es más fácil saber qué se modificó, quién lo hizo y cuándo se hizo
